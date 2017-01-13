@@ -10,7 +10,9 @@ These are the living best practices of User Interface developers which are aimed
 
 ## Code Style Guide
 Proper indentation of code, 4 spaces, on html markup as well as less code.
+
 HTML Example
+
 `
 <div class="class-name">
     <div class="child-class">
