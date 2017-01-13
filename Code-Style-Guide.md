@@ -13,7 +13,8 @@ These are the living best practices of User Interface developers which are aimed
 
     HTML Example
 
-    `<div class="class-name">\n
+    `<div class="class-name">
+
         <div class="child-class">
             <div class="child-class">
                 <!-- content -->
