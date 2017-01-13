@@ -9,19 +9,19 @@ These are the living best practices of User Interface developers which are aimed
 * Icon font consistency (to ensure that an automated task within the build tool chain can be used)
 
 ## Code Style Guide
-Proper indentation of code, 4 spaces, on html markup as well as less code.
+* Proper indentation of code, 4 spaces, on html markup as well as less code.
 
-HTML Example
+    HTML Example
 
-`
-<div class="class-name">
-    <div class="child-class">
+    `
+    <div class="class-name">
         <div class="child-class">
-            <!-- content -->
+            <div class="child-class">
+                <!-- content -->
+            </div>
         </div>
     </div>
-</div>
-`
+    `
  
 Less Example
 
