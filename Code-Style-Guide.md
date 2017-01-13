@@ -42,7 +42,7 @@ These are the living best practices of User Interface developers which are aimed
 * Use kabob case for class name 
     ```less
     .this-is-a-class { 
-        // Definitions 
+        // definitions 
     }
     ```
  
@@ -53,6 +53,7 @@ These are the living best practices of User Interface developers which are aimed
 * Use combined definitions where possible
 
 Don't
+
     ```less
     .class-name{
         padding-top: 10px;
@@ -63,6 +64,7 @@ Don't
     ```
 
 Do
+
     ```less 
     .class-name{
         padding: 10px 5px 15px 5px; 
