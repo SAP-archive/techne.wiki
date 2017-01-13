@@ -1,1 +1,1 @@
-Welcome to the techne wiki!
+Welcome to Techné 
