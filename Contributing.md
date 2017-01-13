@@ -1,5 +1,3 @@
-# Contributing to Techné
-
 Techné is an Open Source project from [SAP Hybris YaaS](https://yaas.io) under the Apache License Version 2.0
 
 Developed by a team of UX Designers and Developers to support Modules and Apps running on the YaaS platform.
