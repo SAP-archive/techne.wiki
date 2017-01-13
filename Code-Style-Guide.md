@@ -52,7 +52,7 @@ These are the living best practices of User Interface developers which are aimed
 
 * Use combined definitions where possible
 
-Don't
+    Don't
 
     ```less
     .class-name{
@@ -63,7 +63,7 @@ Don't
     }
     ```
 
-Do
+    Do
 
     ```less 
     .class-name{
