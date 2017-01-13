@@ -40,9 +40,11 @@ These are the living best practices of User Interface developers which are aimed
 * No unnecessary classes that result in code bloat
  
 * Use kabob case for class name 
-`
-.this-is-a-class { ... }
-`
+    ```less
+    .this-is-a-class { 
+        // Definitions 
+    }
+    ```
  
 * Avoid deep nesting of less/css. Should not to exceed 3 levels unless absolutely necessary.
  
@@ -51,17 +53,18 @@ These are the living best practices of User Interface developers which are aimed
 * Use combined definitions where possible
 
 Don't
-`
-.class-name{
-    padding-top: 10px;
-    padding-left: 5px;
-    padding-right: 5px;
-    padding-bottom: 15px; 
-}
-`
+    ```less
+    .class-name{
+        padding-top: 10px;
+        padding-left: 5px;
+        padding-right: 5px;
+        padding-bottom: 15px; 
+    }
+    ```
+
 Do
-` 
-.class-name{
-    padding: 10px 5px 15px 5px; 
-}
-`
+    ```less 
+    .class-name{
+        padding: 10px 5px 15px 5px; 
+    }
+    ```
