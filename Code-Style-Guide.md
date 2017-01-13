@@ -26,19 +26,15 @@ These are the living best practices of User Interface developers which are aimed
 Less Example
 
 `
+
 .parent-class {
-
     .child-class {
-
         .child-class {
-
             //definitions
-
         }
-
     }
-
 } 
+
 `
  
 * Avoid at inline styles on the html markup. With the valid exception of dynamic images, to take advantage of CSS image features.
