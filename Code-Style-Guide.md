@@ -24,10 +24,11 @@ HTML Example
 `
  
 Less Example
+
 `
-.parent-class{
-    .child-class{
-        .child-class{
+.parent-class {
+    .child-class {
+        .child-class {
             //definitions
         }
     }
