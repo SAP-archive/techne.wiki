@@ -25,6 +25,7 @@ These are the living best practices of User Interface developers which are aimed
     Less Example
 
     `.parent-class {
+
         .child-class {
             .child-class {
                 //definitions
