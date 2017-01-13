@@ -27,11 +27,17 @@ Less Example
 
 `
 .parent-class {
+
     .child-class {
+
         .child-class {
+
             //definitions
+
         }
+
     }
+
 } 
 `
  
