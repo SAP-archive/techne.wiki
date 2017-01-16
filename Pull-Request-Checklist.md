@@ -1,3 +1,7 @@
+Techné Pull Request Checklist is part of the Peer Review process. Used when merging changes to the library.
+
+## Checklist
+
 1. Check the PR.  
    a. **Expect**: No Conflicts, no exceptions
 
