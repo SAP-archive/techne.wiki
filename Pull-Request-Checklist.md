@@ -22,17 +22,18 @@
     a. **Expect**: No change on current components and patterns or starter pages  
     b. **Expect**: New components, patters or starter pages to display and work as intended  
 
-8. Check Mobile  
-    a. Open the local website on a mobile phone or simulator  
-            i. **Expect**: Same functionality on Android and iOS  
-        ii. **Expect**: New functionality to work as intended on Android and iOS  
+8. Mobile: Open the local website on a mobile phone or simulator  
+        a. **Expect**: Same functionality on Android and iOS  
+        b. **Expect**: New functionality to work as intended on Android and iOS  
 
-9.	Check Other Browsers
-a.	Open the local website on Chrome, Firefox, Safari and IE/Edge – free to download VMs from Microsoft are available
-i.	Expect: Style and Functionality to be the ‘same’ across platforms
-10.	Check for the Copy Text
-a.	Read the new copy text and try to spot typos and inconsistencies
-b.	Look at the formatting and layout
-i.	Expect: To be the same as similar text elements on the page or siblings pages
-11.	Check the Code
-a.	Check relevant points on the Code Style guide – TO DO
+9. Other Browsers:Open the local website on Chrome, Firefox, Safari and IE/Edge – free to download VMs from Microsoft are available  
+    a. **Expect**: Style and Functionality to be the ‘same’ across platforms 
+
+10. Check for the Copy Text  
+    a. Read the new copy text and try to spot typos and inconsistencies  
+
+11. Look at the formatting and layout  
+    a. **Expect**: To be the same as similar text elements on the page or siblings pages
+
+12. Code: [Code Style Guide](https://github.com/SAP/techne/wiki/Code-Style-Guide)  
+    a. **Expect**: Relevant points on the Code Style guide to be acknowledged
