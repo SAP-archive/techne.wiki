@@ -1,19 +1,25 @@
 1. Check the PR.  
-   **Expect**: No Conflicts, no exceptions
+   a. **Expect**: No Conflicts, no exceptions
 
 2. Checkout the branch to your local dev environment
-3. Clean all local modified files and build folders – TO DO
-4.	Build the whole project, docs and website: ‘gulp build’
-a.	Expect: No errors
-5.	Serve and watch the local branch: ‘gulp’
-6.	Check the local website against the production website
-a.	Expect: Navigation to be in place
-b.	Expect: Main layout is the same
-c.	Expect: No dead links
-d.	Expect: New guides, components, patterns, starter pages, etc. To be present in the corresponding place
-7.	Check Integrity
-a.	Expect: No change on current components and patterns or starter pages
-b.	Expect: New components, patters or starter pages to display and work as intended
+
+3. Clean all local modified files and build folders – TO DO gulp taks
+
+4. Build the whole project, docs and website: ‘gulp build’  
+    a. **Expect**: No errors
+
+5. Serve and watch the local branch: ‘gulp’
+
+6. Check the local website against the production website
+    a. **Expect**: Navigation to be in place  
+    b. **Expect**: Main layout is the same
+    c. **Expect**: No dead links
+    d. **Expect**: New guides, components, patterns, starter pages, etc. To be present in the corresponding place
+
+7. Check Integrity  
+    a. **Expect**: No change on current components and patterns or starter pages  
+    b. **Expect**: New components, patters or starter pages to display and work as intended  
+
 8.	Check Mobile
 a.	Open the local website on a mobile phone or simulator
 i.	Expect: Same functionality on Android and iOS
