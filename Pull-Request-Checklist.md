@@ -8,7 +8,8 @@
 4. Build the whole project, docs and website: ‘gulp build’  
     a. **Expect**: No errors
 
-5. Serve and watch the local branch: ‘gulp’
+5. Serve and watch the local branch:  
+    `gulp`
 
 6. Check the local website against the production website  
     a. **Expect**: Navigation to be in place  
