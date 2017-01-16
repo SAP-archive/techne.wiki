@@ -24,8 +24,8 @@
 
 8. Check Mobile  
     a. Open the local website on a mobile phone or simulator  
-        i. **Expect**: Same functionality on Android and iOS  
-        ii. *Expect**: New functionality to work as intended on Android and iOS  
+            i. **Expect**: Same functionality on Android and iOS  
+        ii. **Expect**: New functionality to work as intended on Android and iOS  
 
 9.	Check Other Browsers
 a.	Open the local website on Chrome, Firefox, Safari and IE/Edge – free to download VMs from Microsoft are available
