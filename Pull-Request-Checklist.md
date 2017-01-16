@@ -10,11 +10,11 @@
 
 5. Serve and watch the local branch: ‘gulp’
 
-6. Check the local website against the production website
+6. Check the local website against the production website  
     a. **Expect**: Navigation to be in place  
-    b. **Expect**: Main layout is the same
-    c. **Expect**: No dead links
-    d. **Expect**: New guides, components, patterns, starter pages, etc. To be present in the corresponding place
+    b. **Expect**: Main layout is the same  
+    c. **Expect**: No dead links  
+    d. **Expect**: New guides, components, patterns, starter pages, etc. To be present in the corresponding place  
 
 7. Check Integrity  
     a. **Expect**: No change on current components and patterns or starter pages  
