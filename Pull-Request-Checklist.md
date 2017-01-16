@@ -22,7 +22,7 @@
     a. **Expect**: No change on current components and patterns or starter pages  
     b. **Expect**: New components, patters or starter pages to display and work as intended  
 
-8. Check Mobile
+8. Check Mobile  
     a. Open the local website on a mobile phone or simulator  
         i. **Expect**: Same functionality on Android and iOS  
         ii. *Expect**: New functionality to work as intended on Android and iOS  
