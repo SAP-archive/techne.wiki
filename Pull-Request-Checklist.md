@@ -1,6 +1,5 @@
 1. Check the PR.
-
-   *Expect*: No Conflicts, no exceptions
+   **Expect**: No Conflicts, no exceptions
 
 2. Checkout the branch to your local dev environment
 3. Clean all local modified files and build folders – TO DO
