@@ -1,8 +1,9 @@
 1. Check the PR.
-    Expect: No Conflicts, no exceptions
 
-2.	Checkout the branch to your local dev environment
-3.	Clean all local modified files and build folders – TO DO
+   *Expect*: No Conflicts, no exceptions
+
+2. Checkout the branch to your local dev environment
+3. Clean all local modified files and build folders – TO DO
 4.	Build the whole project, docs and website: ‘gulp build’
 a.	Expect: No errors
 5.	Serve and watch the local branch: ‘gulp’
