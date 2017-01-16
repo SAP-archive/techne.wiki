@@ -7,4 +7,4 @@ We will be glad to have your help and contributions to the project, in any form:
 ## Contributing resources
 
 * [Code Style guide](https://github.com/SAP/techne/wiki/Code-Style-Guide)
-* PR Checklist
+* [Pull Request Checklist](https://github.com/SAP/techne/wiki/Pull-Request-Checklist)
