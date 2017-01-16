@@ -3,9 +3,10 @@
 
 2. Checkout the branch to your local dev environment
 
-3. Clean all local modified files and build folders – TO DO gulp taks
+3. Clean all local modified files and build folders – TO DO gulp tasks
 
-4. Build the whole project, docs and website: ‘gulp build’  
+4. Build the whole project, docs and website:  
+    `gulp build`  
     a. **Expect**: No errors
 
 5. Serve and watch the local branch:  
