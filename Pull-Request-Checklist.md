@@ -1,4 +1,4 @@
-* Check the PR.
+1. Check the PR.
     Expect: No Conflicts, no exceptions
 
 2.	Checkout the branch to your local dev environment
