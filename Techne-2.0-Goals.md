@@ -4,7 +4,7 @@
 3. Equip developers with tools and resources to implement Successful Business Experiences with minimal setup and powerful customization
 
 ### Techne 2.0 User Experience Goals
-1. Align the UX Design Elements with the SAP Design Principles.
+1. Align the UX Design Elements with the [SAP Design Principles](https://experience.sap.com/fiori-design-web/design-principles/).
 2. Provides a set of UX Design Elements to create Successful Business Experiences and [Effective User Flows](https://github.com/SAP/techne/wiki/Glossary#effective-user-flow).
 3. Keep the UX Design Elements up to date and relevant.
 
