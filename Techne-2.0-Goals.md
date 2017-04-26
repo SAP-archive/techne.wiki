@@ -1,5 +1,5 @@
 ### Techne 2.0 Goals
-1. Empowers teams to Create [Successful Business Experiences](https://github.com/SAP/techne/wiki/Glossary#successful-business-experiences)
+1. Empowers teams to Create [Successful Business Experiences](https://github.com/SAP/techne/wiki/Glossary#successful-business-experience)
 2. Provide the UX Design Elements needed to design Successful Business Experiences
 3. Equip developers with tools and resources to implement Successful Business Experiences with minimal setup and powerful customization
 
