@@ -1,11 +1,11 @@
 ### Techne 2.0 Goals
-1. Empowers teams to Create Successful Business Experiences
+1. Empowers teams to Create [Successful Business Experiences](https://github.com/SAP/techne/wiki/Glossary#successful-business-experiences)
 2. Provide the UX Design Elements needed to design Successful Business Experiences
 3. Equip developers with tools and resources to implement Successful Business Experiences with minimal setup and powerful customization
 
 ### Techne 2.0 User Experience Goals
 1. Align the UX Design Elements with the SAP Design Principles.
-2. Provides a set of UX Design Elements to create Successful Business Experiences and Effective User Flows.
+2. Provides a set of UX Design Elements to create Successful Business Experiences and [Effective User Flows](https://github.com/SAP/techne/wiki/Glossary#effective-user-flow).
 3. Keep the UX Design Elements up to date and relevant.
 
 ### Techne 2.0 Technology Goals
