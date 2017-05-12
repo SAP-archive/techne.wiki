@@ -1,6 +1,6 @@
 Techne is used to build Business Experiences. 
 
-Every component of the User Experience have a Business Goal and Business value. Using these goals and values we can Design the User Experience in a way that's easy to understand, measure and for the final user to use.
+Every component of the User Experience have a Business Goal and Business Value. Using these goals and values we can Design the User Experience in a way that's easy to understand, measure and for the final user to use.
 
 Also using this Philosophy, mobile screens can be constructed exactly to support the goals of the user on mobile devices, opposite to using the *Responsive* methodology. Resulting in a better Mobile User Experiences.
 
