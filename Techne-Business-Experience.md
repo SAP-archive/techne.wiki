@@ -2,7 +2,7 @@ Techne is used to build Business Experiences.
 
 Every component of the User Experience have a Business Goal and Business value. Using these goals and values we can Design the User Experience in a way that's easy to understand, measure and for the final user to use.
 
-Also using this Philosophy, mobile screens can be constructed exactly to support the goals of the user when interacting with the User Experience in mobile devices, opposite to using the *Responsive* methodology. Resulting in mobile User Exeperiences designed especially for mobile.
+Also using this Philosophy, mobile screens can be constructed exactly to support the goals of the user mobile devices, opposite to using the *Responsive* methodology. Resulting in mobile User Experiences designed especially for mobile.
 
 You can download the **[Techne Philosophy](https://github.com/SAP/techne/files/996000/techne-philosophy.pdf)** in PDF.
 
