@@ -1,5 +1,5 @@
 Techne is used to build Business Experiences with this Philosophy behind.
-You can download the [ Techne Philosophy PDF](https://github.com/SAP/techne/files/995985/techne-philosophy.pdf)
+You can download the **[Techne Philosophy PDF](https://github.com/SAP/techne/files/995985/techne-philosophy.pdf)**
 
 ### Philosophy explained.
 ![1](https://cloud.githubusercontent.com/assets/22662903/25997324/f41b1e0a-371b-11e7-9f1b-35451349b640.png)
