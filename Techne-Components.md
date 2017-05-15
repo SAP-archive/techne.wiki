@@ -1,41 +1,41 @@
 | Category  | Component  | Design  | Implementation  | Available  |
 |---|---|---|---|---|
-|  Structure | Grid  |   |   |   |
+| **Structure** | Grid  |   |   |   |
 |   | Frames  |   |   |   |
 |   | Spacing  |   |   |   |
 |   | Spacing  |   |   |   |
 |   | Layouts  |   |   |   |
-| Colors  | Main Colors  |   |   |   |
+| **Colors** | Main Colors  |   |   |   |
 |   | Themes  |   |   |   |
-| Typography | Headings  |   |   |   |
+| **Typography** | Headings  |   |   |   |
 |  | Help Text  |   |   |   |
 |  | Content  |   |   |   |
-| Containers | Cards  |   |   |   |
+| **Containers** | Cards  |   |   |   |
 |  | Product Thumbnails  |   |   |   |
 |  | Images/Avatars  |   |   |   |
-| Collections | List  |   |   |   |
+| **Collections** | List  |   |   |   |
 |  | Table  |   |   |   |
 |  | Tree  |   |   |   |
 |  | Cards  |   |   |   |
 |  | Product Grid  |   |   |   |
-| Actions | Buttons  |   |   |   |
+| **Actions** | Buttons  |   |   |   |
 |  | Links  |   |   |   |
 |  | Contextual Menu  |   |   |   |
 |  | Expandable Button  |   |   |   |
-| Modals | Information Modal  |   |   |   |
+| **Modals** | Information Modal  |   |   |   |
 |  | Decision Modal  |   |   |   |
 |  | Form Modal  |   |   |   |
-| Forms | Inputs  |   |   |   |
+| **Forms** | Inputs  |   |   |   |
 |  | Textareas  |   |   |   |
 |  | Radio Buttons  |   |   |   |
 |  | Checkboxes  |   |   |   |
 |  | Dropdown  |   |   |   |
 |  | Multi-tab editor  |   |   |   |
-| Navigation | Tabs  |   |   |   |
+| **Navigation** | Tabs  |   |   |   |
 |  | ActionBar  |   |   |   |
 |  | ToolBar  |   |   |   |
 |  | Pagination  |   |   |   |
-| Guidance & Indicators | Tooltip  |   |   |   |
+| **Guidance & Indicators** | Tooltip  |   |   |   |
 |  | Loading indicators  |   |   |   |
 |  | Icons  |   |   |   |
 |  | Alerts  |   |   |   |
