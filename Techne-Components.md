@@ -9,7 +9,7 @@
 | **Typography** | Headings  |   |   |   |
 |  | Help Text  |   |   |   |
 |  | Content  |   |   |   |
-| **Containers** | Cards  |   |   |   |
+| **Containers** | Card  | [#678](https://github.com/SAP/techne/issues/678)  |   |   |
 |  | Product Thumbnails  |   |   |   |
 |  | Images/Avatars  |   |   |   |
 | **Collections** | List  |   |   |   |
