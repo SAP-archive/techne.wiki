@@ -3,7 +3,6 @@
 | **Structure** | Grid  |   |   |   |
 |   | Frames  |   |   |   |
 |   | Spacing  |   |   |   |
-|   | Spacing  |   |   |   |
 |   | Layouts  |   |   |   |
 | **Colors** | Main Colors  |   |   |   |
 |   | Themes  |   |   |   |
