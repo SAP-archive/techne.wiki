@@ -1,4 +1,4 @@
-## What kind of framework would it be in the end?
+### What kind of framework would it be in the end?
 As the name indicates, Techne 2.0 is the evolution of Techne v1.5.x and will be based on these goals: https://github.com/SAP/techne/wiki/Techne-2.0-Goals your can review the process we used to create the goals at: https://github.com/SAP/techne/issues/634. So as per the goals: Techne 2.0 will be aligned with our company, SAP and it will remain framework independent.
  
 ### What is the key differentiator to UI5 / Fiori?
