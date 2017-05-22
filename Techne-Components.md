@@ -1,7 +1,7 @@
 | Category  | Component  | Design  | Implementation  | Available  |
 |---|---|---|---|---|
 | **Structure** | Grid  |   |   |   |
-|   | Frames  |   |   |   |
+|   | Panels  |   |   |   |
 |   | Spacing  |   |   |   |
 |   | Layouts  |   |   |   |
 | **Colors** | Main Colors  |   |   |   |
