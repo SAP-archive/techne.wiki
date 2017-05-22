@@ -9,8 +9,8 @@
 | **Typography** | Headings  |   |   |   |   |
 |  | Help Text  |   |   |   |   |
 |  | Content  |   |   |   |   |
-| **Containers** | Card  | [#678](https://github.com/SAP/techne/issues/678)  |   |   |   |
-|  | Product Thumbnail  | [#680](https://github.com/SAP/techne/issues/680)  |   |   |   |
+| **Containers** | Card  |   | [#678](https://github.com/SAP/techne/issues/678)  |   |   |
+|  | Product Thumbnail  |   |  [#680](https://github.com/SAP/techne/issues/680) |   |   |
 |  | Images/Avatars  |   |   |   |   |
 | **Collections** | List  |   |   |   |   |
 |  | Table  |   |   |   |   |
