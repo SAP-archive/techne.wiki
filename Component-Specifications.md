@@ -18,3 +18,11 @@
 | _Elements_ | `.tn-toggle__input` | true  |  |  |
 | | `.tn-toggle__label` | false  |  | `&[data-activelabel]`,`&[data-inactivelabel]` |
 
+# Contextual Menu
+|| Class  | Required  | Modifiers | Enhancers |
+|---|---|---|---|---|
+| _Block_ | `.tn-contextual-menu` | true | | |
+| _Elements_ | `.tn-contextual-menu__toggle` | true  |  | |
+|| `.tn-contextual-menu__menu` | true | | |
+|| `.tn-contextual-menu__menu-item` | true | | |
+|| `.tn-contextual-menu__menu-link` | false | | |
