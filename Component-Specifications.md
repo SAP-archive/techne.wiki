@@ -34,6 +34,7 @@
 | _Block_ 	| `.tn-form`  	|  | | |
 | _Elements_| `.tn-form__group`|   | `.has-error`, `&.is-disabled`, `[disabled]`, `[readonly]` | |
 |	| `.tn-form__label` (optional) |  	| `.is-required` | `[for]` |
+|	| `.tn-form__tooltip` (optional) |  	|  | |
 |	| `.tn-form__field`|  	| `.is-valid`, `.is-required`, `[required]`, `[readonly]` | `[id]`, `[aria-describedby]`, `[aria-label]` |
 |	| `.tn-form__hint` (optional) | `&--help` | `.is-error` | `[id]` |
 
