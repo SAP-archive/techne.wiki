@@ -46,3 +46,11 @@
 | | `.tn-radio`  |  | `&.is-disabled`, `[disabled]`, `[readonly]`, `[aria-checked="true"]` | `[role="radio"]`, `[aria-label]` |
 
 ## Selects
+
+# Guidance & Indicators
+## Tooltip
+|	| Class  | Required  | Modifiers | Accessibility |
+|---|---|---|---|---|
+| _Block_ 	| `.tn-tooltip`  	| 	| | `[role="tooltip"]`[—^](https://www.w3.org/TR/wai-aria/roles#tooltip)|
+| _Elements_| `.tn-foo__bar`|   | | |
+|			| `.tn-foo__baz`|  	| | |
