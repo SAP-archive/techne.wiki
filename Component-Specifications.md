@@ -1,8 +1,8 @@
 # Buttons
-|| Class  | Required  | Modifiers | Enhancers | Accessibility |
-|---|---|---|---|---|---|
-| _Block_ | `.tn-button`  | true  | `&--primary`, `&--default`, `&--subordinate`, `&--icon`, `&--danger`, `&--link`, `&--add` | `&.is-disabled`, `[disabled]` | `[role="button"]` |
-| _Elements_ | `.tn-button__icon` | false  |  | `&.tn-back-to-top`, `&.tn-icon-{icon}` | `[aria-label=""]` |
+|| Class  | Modifiers | Enhancers | Accessibility |
+|---|---|---|---|---|
+| _Block_ | `.tn-button` (required)   | `&--primary`, `&--default`, `&--subordinate`, `&--icon`, `&--danger`, `&--link`, `&--add` | `&.is-disabled`, `[disabled]` | `[role="button"]` |
+| _Elements_ | `.tn-button__icon`  |  | `&.tn-back-to-top`, `&.tn-icon-{icon}` | `[aria-label=""]` |
 
 # Grouped Buttons
 || Class  | Required  | Modifiers | Enhancers | Accessibility |
