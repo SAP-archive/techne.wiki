@@ -37,15 +37,11 @@
 |	| `.tn-form__field`|  	| `.is-valid`, `.is-required`, `[required]`, `[readonly]` | `[id]`, `[aria-describedby]` |
 |	| `.tn-form__hint`|  	| `.is-error` | `[id]` |
 
-## Text Inputs
+## Inputs
 || Class  | Modifiers | States | Accessibility |
 |---|---|---|---|---|
 | _Block_ 	| `.tn-input`  | `&--textbox`, `[type="textbox"]` | `&.is-disabled`, `[disabled]`, `[readonly]` |  |
-
-## Checked Inputs
-|| Class  | Modifiers | States | Accessibility |
-|---|---|---|---|---|
-| _Block_ 	| `.tn-checkbox`  |  | `&.is-disabled`, `[disabled]`, `[readonly]`, `[aria-checked="true"]` | `[role="checkbox"]`, `[aria-label]` |
-| | `.tn-radio`  |  | `&.is-disabled`, `[disabled]`, `[aria-checked="true"]` | `[role="radio"]`, `[aria-label]` |
+| 	| `.tn-checkbox`  |  | `&.is-disabled`, `[disabled]`, `[readonly]`, `[aria-checked="true"]` | `[role="checkbox"]`, `[aria-label]` |
+| | `.tn-radio`  |  | `&.is-disabled`, `[disabled]`, `[readonly]`, `[aria-checked="true"]` | `[role="radio"]`, `[aria-label]` |
 
 ## Selects
