@@ -51,6 +51,6 @@
 ## Tooltip
 |	| Class  | Required  | Modifiers | Accessibility |
 |---|---|---|---|---|
-| _Block_ 	| `.tn-tooltip`  	| 	| | `[role="tooltip"]`[—^](https://www.w3.org/TR/wai-aria/roles#tooltip)|
-| _Elements_| `.tn-foo__bar`|   | | |
-|			| `.tn-foo__baz`|  	| | |
+| _Block_ 	| `.tn-tooltip`  	| 	| | `[role="tooltip"]`[^](https://www.w3.org/TR/wai-aria/roles#tooltip)|
+| _Elements_| `.tn-tooltip__icon`|   | | |
+|			| `.tn-tooltip__text`|  	| | |
