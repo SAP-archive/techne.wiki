@@ -52,5 +52,5 @@
 |	| Class  | Required  | Modifiers | Accessibility |
 |---|---|---|---|---|
 | _Block_ 	| `.tn-tooltip`  	| 	| | `[role="tooltip"]`[^](https://www.w3.org/TR/wai-aria/roles#tooltip)|
-| _Elements_| `.tn-tooltip__icon`|   | | |
-|			| `.tn-tooltip__text`|  	| | |
+| _Elements_| `.tn-tooltip__icon`|   | | `[aria-describedby]` |
+|			| `.tn-tooltip__text`|  	|  | `[id]` |
