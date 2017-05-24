@@ -49,8 +49,32 @@
 
 # Guidance & Indicators
 ## Tooltip
-|	| Class  | Required  | Modifiers | Accessibility |
+|	| Class  | Modifiers | States | Accessibility |
 |---|---|---|---|---|
 | _Block_ 	| `.tn-tooltip`  	| `&--up`,`&--right`	| | `[role="tooltip"]`[^](https://www.w3.org/TR/wai-aria/roles#tooltip)|
 | _Elements_| `.tn-tooltip__icon`|   | | `[aria-label]`,`[aria-describedby]` |
 |			| `.tn-tooltip__text`|  	|  | `[id]` |
+
+## Spinner
+|	| Class  | Modifiers | States | Accessibility |
+|---|---|---|---|---|
+| _Block_ 	| `.tn-spinner`  	| 	| | |
+| _Elements_| `.tn-spinner__circle`|   | | |
+
+# Navigation
+## Pagination
+|	| Class  | Modifiers | States | Accessibility |
+|---|---|---|---|---|
+| _Block_ 	| `.tn-pagination`  	| 	| | |
+| _Elements_| `.tn-pagination__item`|  | | `[aria-setsize]`,`[aria-posinset]` |
+|| `.tn-pagination__link` |  `&--prev`,`&--next`  | `&.is-disabled`, `.is-active` | `[aria-label]` |
+
+
+
+# Collections
+
+## Lists
+|	| Class  | Modifiers | States | Accessibility |
+|---|---|---|---|---|
+| _Block_ 	| `.tn-list-group`  	| 	| | |
+| _Elements_| `.tn-list-group__item`|   | | |
