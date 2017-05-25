@@ -24,8 +24,8 @@
 |	| Class  | Modifiers | States | Accessibility |
 |---|---|---|---|---|
 | _Block_ 	| `.tn-popover`  	| | | `[id]`,`[role="tooltip"]`[^](https://www.w3.org/TR/wai-aria/roles#tooltip) |
-| _Elements_| `.tn-tooltip__title `|  	|  |  |
-|| `.tn-tooltip__text `|  	|  |  |
+| _Elements_| `.tn-popover__title `|  	|  |  |
+|| `.tn-popover__text `|  	|  |  |
 
 
 
