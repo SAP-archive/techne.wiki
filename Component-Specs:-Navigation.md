@@ -21,7 +21,7 @@
 |	| Class  | Modifiers | States | Accessibility |
 |---|---|---|---|---|
 | _Block_ 	| `.tn-tabs`  	| `&--centered`	| | `[role="tablist"]` |
-| _Elements_| `.tn-tabs__tab` |   | `.is-selected`,`[aria-selected="true"]` |  `[role="tab"]`,`[aria-controls]` |
+| _Elements_| `.tn-tabs__tab` |   | `.is-selected`,`[aria-selected]` |  `[role="tab"]`,`[aria-controls]` |
 
 |	| Class  | Modifiers | States | Accessibility |
 |---|---|---|---|---|
