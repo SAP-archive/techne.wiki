@@ -6,9 +6,10 @@
 |---|---|---|---|---|
 | _Block_ | `.tn-contextual-menu` | | | |
 | _Elements_ | `.tn-contextual-menu__toggle` |  |  | `[aria-label]`,`[aria-haspopup="true"]`,`[aria-controls]` |
-|| `.tn-contextual-menu__menu` | | `.is-expanded`, `[aria-expanded="true"]` | `[id]` |
-|| `.tn-contextual-menu__menu-item` | | | |
-|| `.tn-contextual-menu__menu-link` (optional) | | | |
+|| `.tn-contextual-menu__list` | | `.is-expanded`, `[aria-expanded="true"]` | `[id]` |
+|| `.tn-contextual-menu__header` | | | |
+|| `.tn-contextual-menu__listitem` | | | |
+|| `.tn-contextual-menu__listlink` (optional) | | | |
 
 ## Pagination
 |	| Class  | Modifiers | States | Accessibility |
@@ -26,6 +27,5 @@
 |	| Class  | Modifiers | States | Accessibility |
 |---|---|---|---|---|
 | _Block_ 	| `.tn-tabpanel`  	| `.is-hidden`,`[aria-hidden]`	| | `[role="tabpanel"]`, `[id]` |
-
 
 
