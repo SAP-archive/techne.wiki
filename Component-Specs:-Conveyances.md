@@ -1,6 +1,3 @@
-# Conveyances
-
-
 ## Spinner
 |	| Class  | Modifiers | States | Accessibility |
 |---|---|---|---|---|
