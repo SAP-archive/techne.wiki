@@ -28,4 +28,12 @@
 |---|---|---|---|---|
 | _Block_ 	| `.tn-tabpanel`  	| `.is-hidden`,`[aria-hidden]`	| | `[role="tabpanel"]`, `[id]` |
 
+## Action Bar
+Composite component, uses `.tn-button`
 
+|	| Class  | Modifiers | States | Accessibility |
+|---|---|---|---|---|
+| _Block_ 	| `.tn-actionbar`  	| 	| | |
+| _Elements_| `.tn-actionbar__nav`|   | | |
+|			| `.tn-actionbar__title`|  	| |  |
+|			| `.tn-actionbar__actions`|  	| | `[aria-live]` |
