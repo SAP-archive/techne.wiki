@@ -29,7 +29,7 @@
 | _Block_ 	| `.tn-tabpanel`  	| `.is-hidden`,`[aria-hidden]`	| | `[role="tabpanel"]`, `[id]` |
 
 ## Action Bar
-Composite component, uses `.tn-button`
+Composite component, uses [`.tn-button`](https://github.com/SAP/techne/wiki/Component-Specs:-Inputs#buttons)
 
 |	| Class  | Modifiers | States | Accessibility |
 |---|---|---|---|---|
