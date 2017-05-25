@@ -9,7 +9,6 @@
 
 
 ## Cards
-Composite component, uses `.tn-button--add` (optional), `.tn-label` (optional)
 
 |	| Class  | Modifiers | States | Accessibility |
 |---|---|---|---|---|
