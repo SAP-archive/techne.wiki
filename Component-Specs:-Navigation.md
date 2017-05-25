@@ -7,7 +7,7 @@
 | _Block_ | `.tn-contextual-menu` | | | |
 | _Elements_ | `.tn-contextual-menu__toggle` |  |  | `[aria-label]`,`[aria-haspopup="true"]`,`[aria-controls]` |
 || `.tn-contextual-menu__list` | | `.is-expanded`, `[aria-expanded="true"]` | `[id]` |
-|| `.tn-contextual-menu__header` | | | |
+|| `.tn-contextual-menu__header` (optional) | | | |
 || `.tn-contextual-menu__listitem` | | | |
 || `.tn-contextual-menu__listlink` (optional) | | | |
 
