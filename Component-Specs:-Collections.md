@@ -18,9 +18,9 @@
 
 |	| Class  | Modifiers | States | Accessibility |
 |---|---|---|---|---|
-| _Block_ 	| `.tn-card`  	| `&--full-width`, `&--button`, `&--media`| `.is-disabled`,`[disabled]`, `.is-inactive` | `[role="button"]` |
-| _Elements_| `.tn-card__body`|   | | |
-| | `.tn-card__image`| `&--top`  | | |
+| _Block_ 	| `.tn-card`  	| `&--full-width`, `&--stacked`, `&--button`, `&--media`| `.is-disabled`,`[disabled]`, `.is-inactive` | `[role="button"]` |
+| _Elements_| `.tn-card__content`|   | | |
+| | `.tn-card__media`| `&--vertical`,`&--padded`  | | |
 
 
 
