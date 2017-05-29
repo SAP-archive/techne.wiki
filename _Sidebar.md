@@ -3,7 +3,7 @@
 * [Code Style Guide](https://github.com/SAP/techne/wiki/Code-Style-Guide)
 * [Pull Request Checklist](https://github.com/SAP/techne/wiki/Pull-Request-Checklist)
 
-### [Component](https://github.com/SAP/techne/wiki/Techne-Components)
+### [Components](https://github.com/SAP/techne/wiki/Techne-Components)
 * [Structure](https://github.com/SAP/techne/wiki/Component-Specs:-Structure)
 * [Collections](https://github.com/SAP/techne/wiki/Component-Specs:-Collections)
 * [Inputs](https://github.com/SAP/techne/wiki/Component-Specs:-Inputs)
