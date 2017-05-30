@@ -4,7 +4,7 @@
 || Class  | Modifiers | States | Accessibility |
 |---|---|---|---|---|
 | _Block_ | `.tn-button` | `&--primary`, `&--default`, `&--subordinate`, `&--icon`, `&--danger`, `&--link`, `&--add` | `&.is-disabled`, `[disabled]` | `[role="button"]` |
-| _Elements_ | `.tn-button__icon` (optional) | `&--back-to-top`  | `&.tn-icon-{icon}` | `[aria-label=""]` |
+| _Elements_ | `.tn-button__icon` (optional) | `&--back-to-top`  | `&.tn-icon-{icon}`* | `[aria-label=""]` |
 
 ## Grouped Buttons
 || Class    | Modifiers | States | Accessibility |
@@ -12,6 +12,7 @@
 | _Block_ | `.tn-button-group` |  | `&.is-disabled`, `[disabled]` | `[role="radiogroup"]` |
 | _Elements_ | `.tn-button-group__button`  | `&--primary`  | `&.is-active`,`&.is-disabled`,`[disabled]`,`[aria-selected="true"]` | `[role="radio"]` |
 
+* Note: This is a required child of `.tn-button--icon` more than a state.
 
 ## Forms Layout
 || Class  | Modifiers | States | Accessibility |
