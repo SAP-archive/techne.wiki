@@ -9,7 +9,7 @@
 | **Typography** | Headings  |   |   |   |   |
 |  | Help Text  |   |   |   |   |
 |  | Content  |   |   |   |   |
-| **Containers** | Card  |   | [#678](https://github.com/SAP/techne/issues/678)  | [Specs](https://github.com/SAP/techne/wiki/Component-Specs:-Collections#cards)  |   |
+| **Containers** | Card  | `card`  | [#678](https://github.com/SAP/techne/issues/678)  | [Specs](https://github.com/SAP/techne/wiki/Component-Specs:-Collections#cards)  |   |
 |  | Product Thumbnail  |   |  [#680](https://github.com/SAP/techne/issues/680) |   |   |
 |  | Images/Avatars  |   |   |   |   |
 | **Collections** | List  |   |   | [Specs](https://github.com/SAP/techne/wiki/Component-Specs:-Collections#lists)  |   |
