@@ -13,4 +13,4 @@
 * [Navigation](https://github.com/SAP/techne/wiki/Component-Specs:-Navigation)
 * [Conveyances](https://github.com/SAP/techne/wiki/Component-Specs:-Conveyances)
 
-#### [Techne 2.0 Philosophy](https://github.com/SAP/techne/wiki/Techne-Business-Experience-Philosophy)
+### [Techne 2.0 Philosophy](https://github.com/SAP/techne/wiki/Techne-Business-Experience-Philosophy)
