@@ -9,14 +9,12 @@
 | **Typography** | Headings  |   |   |   |   |
 |  | Help Text  |   |   |   |   |
 |  | Content  |   |   |   |   |
-| **Containers** | Card  | `card`  | [#678](https://github.com/SAP/techne/issues/678)  | [Specs](https://github.com/SAP/techne/wiki/Component-Specs:-Collections#cards)  |   |
-|  | Product Thumbnail  |   |  [#680](https://github.com/SAP/techne/issues/680) |   |   |
+| **Containers** | Card  | `card`  | [#678](https://github.com/SAP/techne/issues/678), [#680](https://github.com/SAP/techne/issues/680)  | [Specs](https://github.com/SAP/techne/wiki/Component-Specs:-Collections#cards)  |   |
 |  | Images/Avatars  |   |   |   |   |
 | **Collections** | List  |   |   | [Specs](https://github.com/SAP/techne/wiki/Component-Specs:-Collections#lists)  |   |
 |  | Table  |   |   |   |   |
 |  | Tree  |   |   |   |   |
 |  | Cards  |   |   | [Specs](https://github.com/SAP/techne/wiki/Component-Specs:-Collections#cards)  |   |
-|  | Product Grid  |   |   |   |   |
 | **Actions** | Buttons  | `button`  |   |   |   |
 |  | Links  |   |   |   |   |
 |  | Contextual Menu  |   |   |   |   |
