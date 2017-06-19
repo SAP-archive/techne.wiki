@@ -1,0 +1,1 @@
+> Use this template to recollect and display all Design information for a Component
