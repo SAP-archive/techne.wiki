@@ -22,7 +22,7 @@
 | **Modals** | Information Modal  |   |   |   |   |
 |  | Decision Modal  |   |   |   |   |
 |  | Form Modal  |   |   |   |   |
-| **Forms** | Inputs  |   |   |   |   |
+| **Forms** | Inputs  |   | [Design](https://github.com/SAP/techne/wiki/Form-Inputs)  |   |   |
 |  | Textareas  |   |   |   |   |
 |  | Radio Buttons  |   |   |   |   |
 |  | Checkboxes  |   |   |   |   |
