@@ -7,6 +7,8 @@ The Form Inputs are for the user to enter information. They can display validati
 ## Types and variants [#733](https://github.com/SAP/techne/issues/733)
 ![input-lines 2](https://user-images.githubusercontent.com/22662903/27323638-875acc52-55a2-11e7-8c2b-ada005b3cac8.png)
 
+## Visuals [#737](https://github.com/SAP/techne/issues/737)
+
 | Type | Use | Example |
 |---|---|---|
 | **Standard** | Text entry | names, identifiers |
@@ -42,3 +44,11 @@ The Form Inputs are for the user to enter information. They can display validati
 | **Invalid** | Display when the entered information is not correct, empty or is invalid | highlight in an *negative* color; red for example |
 | **Valid** | Not always used. Display when the entered information is valid | highlight with an *positive* color; green for exmaple |
 | **Mandatory** | The field have validation and the status can be mutated to **Invalid** or **Valid** | The usual way to signal the user a field is mandatory, per convention, is to display an `*` along with the label. Also the **Mandatory** input fields can have more contrast than the **Normal** input fields
+
+## Help elements [#738](https://github.com/SAP/techne/issues/738)
+| Name | Description |
+|---|---|
+| Help Icon | Displayed above the input element, positioned to the top, right. When hovered it will display a **tooltip** will display a popup with related information. On **Mobile** the tooltip can be triggered by taping the icon |
+|Help Text | Always visible, located bellow the input element |
+
+**Global Show Help behavior**: When the Show Help global toggle is activated, the Text displayed inside the tooltip becomes a **Help Text** and the **Help Icon** disappears.
