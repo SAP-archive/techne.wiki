@@ -2,7 +2,7 @@
 |---|---|---|---|---|---|
 | **Structure** | Grid  |   |   |   |   |
 |   | Panels  |   |   |   |   |
-|   | Spacing  |   |   |   |   |
+|   | Spacing  |   | [Design](https://github.com/SAP/techne/wiki/Sapcing-Design-specs)  |   |   |
 |   | Layouts  |   |   |   |   |
 | **Colors** | Main Colors  |   |   |   |   |
 |   | Themes  |   |   |   |   |
