@@ -14,7 +14,7 @@ Then all other spacing values are calculated from the base spacing in the form o
 | 9a | 90 |
 | 10a | 100 |
 
-### Spacing settings
+### Spacing settings [#764](https://github.com/SAP/techne/issues/764)
 
 | Spacing | Representation |
 |---|---|
