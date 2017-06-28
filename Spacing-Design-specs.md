@@ -14,6 +14,14 @@ Then all other spacing values are calculated from the base spacing in the form o
 | 9a | 90 |
 | 10a | 100 |
 
+### Spacing settings
+
+| Spacing | Representation |
+|---|---|
+| **Normal**<br/>**a** = 10 | ![normal spacing](https://user-images.githubusercontent.com/22662903/27426742-ed63a050-573c-11e7-8a6f-792ba1dfbd8f.png) |
+| **Compact**<br/>**a** = 5 | ![compact spacing](https://user-images.githubusercontent.com/22662903/27426765-fe167864-573c-11e7-9f54-5252c519bcd0.png) | 
+
+
 ### Examples
 ![image](https://user-images.githubusercontent.com/22662903/27555373-cd6928a6-5ab1-11e7-8153-6221f74ffa1a.png)
 
