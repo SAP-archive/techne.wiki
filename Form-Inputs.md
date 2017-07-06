@@ -20,7 +20,7 @@ The Form Inputs are for the user to enter information. They can display validati
 
 ## Visuals [#737](https://github.com/SAP/techne/issues/737)
 
-In progress
+![techne_2 0_inputs types with common elements](https://user-images.githubusercontent.com/28761982/27874087-f0082c72-6173-11e7-9a76-2b15e1800260.jpg)
 
 ## Common UX Elements [#735](https://github.com/SAP/techne/issues/735)
 ![27042960-db100598-4f98-11e7-8269-00d7bea74d33](https://user-images.githubusercontent.com/22662903/27300560-618339dc-5530-11e7-8b61-2f779a46a866.png)
