@@ -18,10 +18,6 @@ The Form Inputs are for the user to enter information. They can display validati
 | **Action** | Display also a button with label or icon that performs an action with the content of the input | add items to a list, copy content to the clipboard.|
 | **Textarea** | Long text entry | descriptions, copy text  |
 
-## Visuals [#737](https://github.com/SAP/techne/issues/737)
-
-![techne_2 0_inputs types with common elements](https://user-images.githubusercontent.com/28761982/27874087-f0082c72-6173-11e7-9a76-2b15e1800260.jpg)
-
 ## Common UX Elements [#735](https://github.com/SAP/techne/issues/735)
 ![27042960-db100598-4f98-11e7-8269-00d7bea74d33](https://user-images.githubusercontent.com/22662903/27300560-618339dc-5530-11e7-8b61-2f779a46a866.png)
 
@@ -35,6 +31,12 @@ The Form Inputs are for the user to enter information. They can display validati
 | **Action Button** | Can perform an action. |
 | **Counter** | Displays the remaining characters left on the input. |
 | **Spin Box** | Displays *up/increase* and *down/decrease* buttons that modify the numeric value accordingly. |
+
+
+## Visuals [#737](https://github.com/SAP/techne/issues/737)
+
+![techne_2 0_inputs types with common elements](https://user-images.githubusercontent.com/28761982/27874087-f0082c72-6173-11e7-9a76-2b15e1800260.jpg)
+
 
 ## Form Inputs Status [#763](https://github.com/SAP/techne/issues/736)
 ![27699293-63e0ab56-5cbf-11e7-98ab-c0aa8fb3549a](https://user-images.githubusercontent.com/22662903/27738712-73e43cf0-5dac-11e7-9c66-679781ae19b7.jpg)
