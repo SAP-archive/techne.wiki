@@ -15,7 +15,7 @@
 |  | Table  |   |   |   |   |
 |  | Tree  |   |   |   |   |
 |  | Cards  |   |   | [Specs](https://github.com/SAP/techne/wiki/Component-Specs:-Collections#cards)  |   |
-| **Actions** | Buttons  | `button`  |   |   |   |
+| **Actions** | Buttons  | `button`  | [Design](https://github.com/SAP/techne/wiki/Actions)  |   |   |
 |  | Links  |   |   |   |   |
 |  | Contextual Menu  |   |   |   |   |
 |  | Expandable Button  |   |   |   |   |
