@@ -28,8 +28,20 @@ The Comon UX Elements and dimensions can be combined
 | Button + Caption + Icon | Adds a easy recognisable visual representation for the action along with the label. This type of icon can be displayed vertically, getting the icon a most prominent place |
 | Button + Icon | Only a visual representation of the action is displayed. Use with care since there is no textual information and users may not recognise the icon right away. |
 
+
+
+## Status
+An action can have the following status
+
+| Status | Description |
+|---|---|
+| Normal | The default state of the action. Using an Primary Action color |
+| Hover | Light change of color/background color when cursor is hovering |
+| Focused | Signal to the user the current button have the focus. Use a visual effect |
+| Active | Only when pressed. It should signal the action is been pressed |
+| Disabled | The action should be visually less prominent. It cannot be clicked or focused. |
+
 ## Spacing
 Using the spacing system documented on https://github.com/SAP/techne/wiki/Spacing-Design-specs
-
 
 ![image](https://user-images.githubusercontent.com/22662903/28012218-681c4f96-6565-11e7-901f-c7c8b10bbbd0.png)
