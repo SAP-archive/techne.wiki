@@ -4,7 +4,7 @@
 |   | Panels  |   |   |   |   |
 |   | Spacing  |   | [Design](https://github.com/SAP/techne/wiki/Spacing-Design-specs)  |   |   |
 |   | Layouts  |   |   |   |   |
-| **Colors** | Main Colors  |   |   |   |   |
+| **Colors** | Main Colors  |   | [Design](https://github.com/SAP/techne/wiki/Colors)  |   |   |
 |   | Themes  |   |   |   |   |
 | **Typography** | Headings  |   |   |   |   |
 |  | Help Text  |   |   |   |   |
