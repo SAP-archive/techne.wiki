@@ -35,10 +35,10 @@ An action can have the following status
 
 | Status | Description |
 |---|---|
-| Normal | The default state of the action. Using an Primary Action color |
-| Hover | Light change of color/background color when cursor is hovering |
-| Focused | Signal to the user the current button have the focus. Use a visual effect |
-| Active | Only when pressed. It should signal the action is been pressed |
+| Normal | The default state of the action. Using an [Primary Action](https://github.com/SAP/techne/wiki/Colors#palette-details) color |
+| Hover | Light change of color/background color when cursor is hovering. Use a shade of the [Primary Action](https://github.com/SAP/techne/wiki/Colors#palette-details) color  |
+| Focused | Signal to the user the current button have the focus. Use a visual effect like glow or a visible border. |
+| Active | Only when pressed. It should signal the action is been pressed. Use a shade of [Primary Action](https://github.com/SAP/techne/wiki/Colors#palette-details) color |
 | Disabled | The action should be visually less prominent. It cannot be clicked or focused. |
 
 ## Spacing
