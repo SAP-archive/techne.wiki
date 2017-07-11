@@ -20,19 +20,20 @@
 || Class  | Modifiers | States | Accessibility |
 |---|---|---|---|---|
 | _Block_ 	| `.tn-form`  	|  | | |
-| _Elements_| `.tn-form__group`|   | `.has-error`, `&.is-disabled`, `[disabled]`, `[readonly]` | |
+| _Elements_| `.tn-form__set` (optional) |   | `.has-error`, `&.is-disabled`, `[disabled]`, `[readonly]`, `.is-readonly` | |
+|       | `.tn-form__group`|   | `.has-error`, `&.is-disabled`, `[disabled]`, `[readonly]`, `.is-readonly` | |
 |	| `.tn-form__label` (optional) |  	| `.is-required` | `[for]` |
 |	| `.tn-form__tooltip` (optional) |  `&--align-right`	|  | |
-|	| `.tn-form__field`|  	| `.is-valid`, `.is-required`, `[required]`, `[readonly]` | `[id]`, `[aria-describedby]`, `[aria-label]` |
-|	| `.tn-form__hint` (optional) | `&--help` | `.is-error` | `[id]` |
+|	| `.tn-form__control`|  	| `.is-valid`, `.is-required`, `[required]`, `[readonly]` | `[id]`, `[aria-describedby]`, `[aria-label]` |
+|	| `.tn-form__message` (optional) | `&--help` | `.is-error` | `[id]` |
 
 
 ## Inputs
 || Class  | Modifiers | States | Accessibility |
 |---|---|---|---|---|
-| _Block_ 	| `.tn-input`  | `&--textbox`, `[type="textbox"]` | `&.is-disabled`, `[disabled]`, `[readonly]` |  |
-| 	| `.tn-checkbox`  |  | `&.is-disabled`, `[disabled]`, `[readonly]`, `[aria-checked="true"]` | `[role="checkbox"]`, `[aria-label]` |
-| | `.tn-radio`  |  | `&.is-disabled`, `[disabled]`, `[readonly]`, `[aria-checked="true"]` | `[role="radio"]`, `[aria-label]` |
+| _Block_ 	| `.tn-input-group`  | |  |  |
+| 	| `.tn-input-group__addon`  | `&--btn-up`,`&--btn-down` |  | `[role="checkbox"]`, `[aria-label]` |
+
 
 ## Toggles
 || Class   | Modifiers | States | Accessibility |
