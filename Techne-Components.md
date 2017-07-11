@@ -22,8 +22,8 @@
 | **Modals** | Information Modal  |   |   |   |   |
 |  | Decision Modal  |   |   |   |   |
 |  | Form Modal  |   |   |   |   |
-| **Forms** | Forms  | `form-group`  | [Design](https://github.com/SAP/techne/wiki/Form-Inputs)  | (Forms)[https://github.com/SAP/techne/wiki/Component-Specs:-Inputs#forms-layout]  |   |
-|  | Inputs  |  `input-group` | [Design](https://github.com/SAP/techne/wiki/Form-Inputs)  | (Inputs)[https://github.com/SAP/techne/wiki/Component-Specs:-Inputs]  |   |
+| **Forms** | Forms  | `form-group`  | [Design](https://github.com/SAP/techne/wiki/Form-Inputs)  | [Forms](https://github.com/SAP/techne/wiki/Component-Specs:-Inputs#forms-layout)  |   |
+|  | Inputs  |  `input-group` | [Design](https://github.com/SAP/techne/wiki/Form-Inputs)  | [Inputs](https://github.com/SAP/techne/wiki/Component-Specs:-Inputs)  |   |
 |  | Textareas  |   |   |   |   |
 |  | Radio Buttons  |   |   |   |   |
 |  | Checkboxes  |   |   |   |   |
