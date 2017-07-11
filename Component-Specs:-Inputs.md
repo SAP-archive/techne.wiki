@@ -20,12 +20,12 @@
 || Class  | Modifiers | States | Accessibility |
 |---|---|---|---|---|
 | _Block_ 	| `.tn-form`  	|  | | |
-| _Elements_| `.tn-form__set` (optional) |   | `.has-error`, `&.is-disabled`, `[disabled]`, `[readonly]`, `.is-readonly` | |
+| _Elements_| `.tn-form__set` (optional) |   | `&.has-error`, `&.is-disabled`, `[disabled]`, `[readonly]`, `.is-readonly` | |
 |       | `.tn-form__group`|   | `.has-error`, `&.is-disabled`, `[disabled]`, `[readonly]`, `.is-readonly` | |
-|	| `.tn-form__label` (optional) |  	| `.is-required` | `[for]` |
+|	| `.tn-form__label` (optional) |  	| `&.is-required` | `[for]` |
 |	| `.tn-form__tooltip` (optional) |  `&--align-right`	|  | |
-|	| `.tn-form__control`|  	| `.is-valid`, `.is-required`, `[required]`, `[readonly]` | `[id]`, `[aria-describedby]`, `[aria-label]` |
-|	| `.tn-form__message` (optional) | `&--help` | `.is-error` | `[id]` |
+|	| `.tn-form__control`|  	| `&.is-valid`, `.is-required`, `[required]`, `[readonly]` | `[id]`, `[aria-describedby]`, `[aria-label]` |
+|	| `.tn-form__message` (optional) | `&--help` | `&.is-error` | `[id]` |
 
 
 ## Inputs
