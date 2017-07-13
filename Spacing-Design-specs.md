@@ -6,20 +6,20 @@ Then all other spacing values are calculated from the base spacing in the form o
 
 | Notation | Value |
 |---|---|
-| a5 | 5 |
-| a | 10 |
-| 2a | 20 |
-| 3a | 30 |
+| a5 | 4 |
+| a | 8 |
+| 2a | 16 |
+| 3a | 24 |
 | ... | ...|
-| 9a | 90 |
-| 10a | 100 |
+| 9a | 72 |
+| 10a | 80 |
 
 ### Spacing settings [#764](https://github.com/SAP/techne/issues/764)
 
 | Spacing | Representation |
 |---|---|
-| **Normal**<br/>**a** = 10 | ![normal spacing](https://user-images.githubusercontent.com/22662903/27426742-ed63a050-573c-11e7-8a6f-792ba1dfbd8f.png) |
-| **Compact**<br/>**a** = 5 | ![compact spacing](https://user-images.githubusercontent.com/22662903/27426765-fe167864-573c-11e7-9f54-5252c519bcd0.png) | 
+| **Normal**<br/>**a** = 8 | ![normal spacing](https://user-images.githubusercontent.com/22662903/27426742-ed63a050-573c-11e7-8a6f-792ba1dfbd8f.png) |
+| **Compact**<br/>**a** = 4 | ![compact spacing](https://user-images.githubusercontent.com/22662903/27426765-fe167864-573c-11e7-9f54-5252c519bcd0.png) | 
 
 ### Examples of usage
 
