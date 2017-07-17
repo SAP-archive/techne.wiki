@@ -87,3 +87,15 @@ The **Action Bar** will be divided in two:
 
       **Prototype Video for the flow behaviour**: [techne-action-bar.mp4.zip](https://github.com/SAP/techne/files/1147820/techne-action-bar.mp4.zip)
 
+      **Note**: When the **Location** text is longer as the space given, it will be truncated as follows
+
+      ![image](https://user-images.githubusercontent.com/22662903/28258278-ac469de6-6ad0-11e7-960d-ff10fb1d0044.png)
+ 
+
+### Mobile use cases
+
+| Wireframe | Wireframe |
+|---|---|
+| **1** <br/> ![image](https://user-images.githubusercontent.com/22662903/28207295-7b7de230-6889-11e7-8440-8e0ef3ea379f.png)| **2** <br/> ![image](https://user-images.githubusercontent.com/22662903/28206930-20ff2914-6888-11e7-94a8-ba202b807e89.png)|
+| **3** <br/> ![image](https://user-images.githubusercontent.com/22662903/28207018-75900642-6888-11e7-8e0c-a44a4d32dc37.png)| **4** <br/> ![image](https://user-images.githubusercontent.com/22662903/28207053-8f1be52c-6888-11e7-99c8-03627c17b4e4.png) |
+| **5** <br/> ![image](https://user-images.githubusercontent.com/22662903/28207101-b8424cd4-6888-11e7-97e4-be59ecc1b53d.png) | **6** <br/> ![image](https://user-images.githubusercontent.com/22662903/28207226-29093df6-6889-11e7-9344-cbbe6a66db94.png) |
