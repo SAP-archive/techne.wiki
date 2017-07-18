@@ -41,7 +41,31 @@ An action can have the following status
 | Active | Only when pressed. It should signal the action is been pressed. Use a shade of [Primary Action](https://github.com/SAP/techne/wiki/Colors#palette-details) color |
 | Disabled | The action should be visually less prominent. It cannot be clicked or focused. |
 
-## Spacing
+### Actions Priority
+
+When two or more **Actions** are displayed together, the **most important action** will be the **Standard type** and all **others** are **Flat**. 
+
+1. Multiple buttons on the **Action Bar**
+
+    In this case there is no most important action, so all actions are **Flat**<br/>
+    ![image](https://user-images.githubusercontent.com/22662903/28309639-44dddd9c-6baa-11e7-825f-e29428ab06d8.png)
+
+    As well when all the actions are under the **Actions Menu**<br/>
+    ![image](https://user-images.githubusercontent.com/22662903/28309677-635800b8-6baa-11e7-9f74-27785ec0d6af.png)
+
+3. Save/Cancel
+    
+    In this case the "Save" action is most important so it will use the **Standard** type<br/>
+    ![image](https://user-images.githubusercontent.com/22662903/28309743-9b8f77ea-6baa-11e7-9a6d-1016e091eb93.png)
+
+    Same if the Save/Cancel combination is uses on a Modal<br/>
+    ![image](https://user-images.githubusercontent.com/22662903/28309766-b6809a02-6baa-11e7-9386-6f6b8656cee7.png)
+
+    When there is more than two actions for only one can be the most important<br/>
+    ![image](https://user-images.githubusercontent.com/22662903/28309825-d95dcf54-6baa-11e7-8275-1d94b11a2b30.png)
+
+
+## Spacing - WIP!
 Using the spacing system documented on https://github.com/SAP/techne/wiki/Spacing-Design-specs
 
 ![image](https://user-images.githubusercontent.com/22662903/28012218-681c4f96-6565-11e7-901f-c7c8b10bbbd0.png)
