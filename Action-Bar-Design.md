@@ -27,6 +27,12 @@ The **Action Bar** will be divided in two:
     
 ![image](https://user-images.githubusercontent.com/22662903/28206834-cc4c1f08-6887-11e7-82c9-97daa95aa264.png)
 
+### Back Button Behaviour
+The **Back Button** is only used, in the case where the user navigates from a **Collection** on screen to the **Object Details** page; in this case there is no option on any other **Navigation Component** to go **Back** to the **Collection**. That's why the **Back Button** is needed. Exemplified on the next wireframe
+
+![image](https://user-images.githubusercontent.com/22662903/28316060-6d5bb818-6bc1-11e7-961a-b6563a957d0e.png)
+
+
 ### Uses cases and UX Elements behaviour
 
 1. Only display the Page Title. The page title will be present at all times.
