@@ -1,4 +1,4 @@
-| Category  | Component  | Key | Design  | Implementation  | Available  |
+| Category  | Component  | Key | Designed  | Implemented  | Available  |
 |---|---|---|---|---|---|
 | **Structure** | Grid  |   |   |   |   |
 |   | Panels  |   |   |   |   |
