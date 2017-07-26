@@ -30,7 +30,7 @@
 |  | Dropdown  |   |   |   |   |
 |  | Multi-tab editor  |   |   |   |   |
 | **Navigation** | Tabs  |   |   |   |   |
-|  | ActionBar  |   | [Design](https://github.com/SAP/techne/wiki/Action-Bar-Design)  |   |   |
+|  | ActionBar  |   |   |   |   |
 |  | ToolBar  |   |   |   |   |
 |  | Pagination  |   |   |   |   |
 | **Guidance & Indicators** | Tooltip  |   |   |   |   |
