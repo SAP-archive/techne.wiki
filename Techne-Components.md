@@ -35,7 +35,7 @@
 |  | Pagination  |   |   |   |   |
 | **Guidance & Indicators** | Tooltip  |   |   |   |   |
 |  | Loading indicators  |   |   |   |   |
-|  | Icons  |   |   |   |   |
+|  | Icons  |   | [Design](https://github.com/SAP/techne/wiki/Icons)  |   |   |
 |  | Alerts  |   |   |   |   |
 |  | Tours  |   |   |   |   |
 |  | Wizards  |   |   |   |   |
