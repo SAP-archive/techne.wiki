@@ -25,7 +25,7 @@
 | **Forms** | Forms  | `form-group`  | [Design](https://github.com/SAP/techne/wiki/Form-Inputs)  | [Specs](https://github.com/SAP/techne/wiki/Component-Specs:-Inputs#forms-layout)  |   |
 |  | Inputs  |  `input-group` | [Design](https://github.com/SAP/techne/wiki/Form-Inputs)  | [Specs](https://github.com/SAP/techne/wiki/Component-Specs:-Inputs)  |   |
 |  | Textareas  |   |   |   |   |
-|  | Radio Buttons  |   |   |   |   |
+|  | Radio Buttons  |   | [Design](https://github.com/SAP/techne/wiki/Radio-Buttons)  |   |   |
 |  | Checkboxes  |   | [Design](https://github.com/SAP/techne/wiki/Check-Boxes)  |   |   |
 |  | Dropdown  |   |   |   |   |
 |  | Multi-tab editor  |   |   |   |   |
