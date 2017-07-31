@@ -17,19 +17,6 @@ Two main variants are used depending on the visual emphasis required.
 | Caption | Short text describing the action that will be perform on click/tap; for example: **Save**, **Cancel** |
 | Icon | Visual representation of the action, can used alone or along with the **Caption** |
 
-## Wireframes
-The Comon UX Elements and dimensions can be combined 
-
-![image](https://user-images.githubusercontent.com/22662903/27916218-b957c66a-6268-11e7-8b4d-af0ffa69f80c.png)
-
-| Combination | Usage |
-|---|---|
-| Button + Caption | Most common action. |
-| Button + Caption + Icon | Adds a easy recognisable visual representation for the action along with the label. This type of icon can be displayed vertically, getting the icon a most prominent place |
-| Button + Icon | Only a visual representation of the action is displayed. Use with care since there is no textual information and users may not recognise the icon right away. |
-
-
-
 ## Status
 An action can have the following status
 
@@ -65,7 +52,9 @@ When two or more **Actions** are displayed together, the **most important action
     ![image](https://user-images.githubusercontent.com/22662903/28309825-d95dcf54-6baa-11e7-8275-1d94b11a2b30.png)
 
 
-## Spacing - WIP!
-Using the spacing system documented on https://github.com/SAP/techne/wiki/Spacing-Design-specs
+## Visuals + Sizes + Spacing
 
-![image](https://user-images.githubusercontent.com/22662903/28012218-681c4f96-6565-11e7-901f-c7c8b10bbbd0.png)
+![techne_2 0_square button guidelines](https://user-images.githubusercontent.com/28761982/28639951-b3b809f2-720f-11e7-8127-88933af63df0.png)
+![techne_2 0_text button w icon](https://user-images.githubusercontent.com/28761982/28639953-b4888410-720f-11e7-87d3-1790e10fae1b.png)
+![techne_2 0_text buttons](https://user-images.githubusercontent.com/28761982/28639952-b3c832fa-720f-11e7-9b1b-1d4c0e0a3df7.png)
+
