@@ -1,7 +1,8 @@
 To more easily organize and use the color. They are divided by groups.
 
 ### Visual representation
-![Techne colors](https://user-images.githubusercontent.com/28761982/27875282-445daa1e-6178-11e7-961d-cb4b8a726f71.jpg)
+
+![techne_2 0_colorpalette_master](https://user-images.githubusercontent.com/28761982/28792001-e0f0ed84-75f3-11e7-94a8-2dd4e110e7b3.png)
 
 ### Palette Details
 Every group can contains "colors" which are identified by a Color name. Every **Color Name** have at least one **Color Shade**
