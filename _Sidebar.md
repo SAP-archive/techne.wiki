@@ -7,4 +7,4 @@
 
 ### [Techne 2.0 Components](https://github.com/SAP/techne/wiki/Techne-Components)
 
-### [Development Guidelines](https://github.com/SAP/techne/wiki/Techne-Development)
+### [Development Guidelines](https://github.com/SAP/techne/wiki/Development-Guidelines)
