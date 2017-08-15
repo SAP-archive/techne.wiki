@@ -7,4 +7,4 @@
 
 ### [Techne 2.0 Components](https://github.com/SAP/techne/wiki/Techne-Components)
 
-### [Techne 2.0 Philosophy](https://github.com/SAP/techne/wiki/Techne-Business-Experience-Philosophy)
+### [Techne Development](https://github.com/SAP/techne/wiki/Techne-Development)
