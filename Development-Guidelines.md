@@ -17,7 +17,7 @@ The workflow to implement a new component or modify an existing component.
 > If approved continue ⤵︎, else send back to Developer ⤴︎
 - Check off `[ ] Code review` workflow task in the issue
 - Assign for design review
-- Move issue to QA column on board
+- Move issue to Design Review column on board
 
 ## Design Reviewer
 - Thorough visual review in branch `feature/ISSUE_NUMBER`. See [`test/README`](https://github.com/SAP/techne/tree/v2.0/test#how-to-test-a-feature-branch) to get started.
