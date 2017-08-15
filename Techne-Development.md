@@ -26,7 +26,7 @@ The workflow to implement a new component or modify an existing component.
 - Move issue to Done column on board
 
 ## Developer or Scrum Master
-- Merge PR to `v2` and delete the feature branch
+- Merge PR to `v2.0` and delete the feature branch
 - Check off `[ ] Merged` workflow task in the issue
 - Close the issue
 
