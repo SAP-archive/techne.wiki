@@ -9,12 +9,12 @@
 | **Typography** | Headings  |   |   |   |   |
 |  | Help Text  |   |   |   |   |
 |  | Content  |   |   |   |   |
-| **Containers** | Card  | `card`  | [#678](https://github.com/SAP/techne/issues/678), [#680](https://github.com/SAP/techne/issues/680), [Card Actions](https://github.com/SAP/techne/wiki/Card-Actions)  | [Specs](https://github.com/SAP/techne/wiki/Component-Specs:-Collections#cards)  |   |
+| **Containers** | Card  | `card`  | [#678](https://github.com/SAP/techne/issues/678), [#680](https://github.com/SAP/techne/issues/680), [Card Actions](https://github.com/SAP/techne/wiki/Card-Actions)  |   |   |
 |  | Images/Avatars  |   |   |   |   |
-| **Collections** | List  |   |   | [Specs](https://github.com/SAP/techne/wiki/Component-Specs:-Collections#lists)  |   |
+| **Collections** | List  |   |   |   |   |
 |  | Table  |   |   |   |   |
 |  | Tree  |   |   |   |   |
-|  | Cards  |   |   | [Specs](https://github.com/SAP/techne/wiki/Component-Specs:-Collections#cards)  |   |
+|  | Cards  |   |   |   |   |
 | **Actions** | Buttons  | `button`  | [Design](https://github.com/SAP/techne/wiki/Actions)  |   |   |
 |  | Links  |   |   |   |   |
 |  | Contextual Menu  |   |   |   |   |
@@ -22,8 +22,8 @@
 | **Modals** | Information Modal  |   |   |   |   |
 |  | Decision Modal  |   |   |   |   |
 |  | Form Modal  |   |   |   |   |
-| **Forms** | Forms  | `form`  | [Design](https://github.com/SAP/techne/wiki/Form-Inputs)  | [Specs](https://github.com/SAP/techne/wiki/Component-Specs:-Inputs#forms-layout)  |   |
-|  | Inputs  |  `input-group` | [Design](https://github.com/SAP/techne/wiki/Form-Inputs)  | [Specs](https://github.com/SAP/techne/wiki/Component-Specs:-Inputs)  |   |
+| **Forms** | Forms  | `form`  | [Design](https://github.com/SAP/techne/wiki/Form-Inputs)  |   |   |
+|  | Inputs  |  `input-group` | [Design](https://github.com/SAP/techne/wiki/Form-Inputs)  |   |   |
 |  | Textareas  |   |   |   |   |
 |  | Radio Buttons  |   | [Design](https://github.com/SAP/techne/wiki/Radio-Buttons)  |   |   |
 |  | Checkboxes  |   | [Design](https://github.com/SAP/techne/wiki/Check-Boxes)  |   |   |
