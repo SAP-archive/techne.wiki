@@ -1,9 +1,8 @@
 Releases must follow a specific order of operations. The library and website may be released separately.
 
 # The package
-- [ ] **Bump version**
-
-Bump the version number following semvar standards in `package.json`
+- [ ] ### Bump version
+Update the version number following semvar standards in `package.json`
 
 - [ ] **Build icons**
 
