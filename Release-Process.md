@@ -2,13 +2,13 @@ Releases must follow a specific order of operations. The library and website may
 
 # The package
 - [ ] **Bump version**
- - Update the version number following semvar standards in `package.json`
+  - Update the version number following semvar standards in `package.json`
 
 - [ ] **Build icons**
- - Run `gulp icons` to generate the icon font and SCSS files.
+  - Run `gulp icons` to generate the icon font and SCSS files.
 
 - [ ] **Build package**
- - Run `gulp build:dist --production` to compile the full library and standalone component CSS files, expanded and minified.
+  - Run `gulp build:dist --production` to compile the full library and standalone component CSS files, expanded and minified.
 
 
 # The docs
