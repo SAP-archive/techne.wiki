@@ -8,4 +8,5 @@
 ### [Techne 2.0 Components](https://github.com/SAP/techne/wiki/Techne-Components)
 
 ### [Development Guidelines](https://github.com/SAP/techne/wiki/Development-Guidelines)
-* [Component-Specifications](https://github.com/SAP/techne/wiki/Component-Specifications)
+* [Component Specifications](https://github.com/SAP/techne/wiki/Component-Specifications)
+* [Release Process](https://github.com/SAP/techne/wiki/Release-Process)
