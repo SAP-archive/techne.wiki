@@ -20,6 +20,9 @@ Releases must follow a specific order of operations. The library and website may
 # The docs
 
 - [ ] **Create a new release branch**
+  - Make sure all pull requests are reviewed, tested and merged prior to creating a release branch 
 - [ ] **Create a new release tag in github**
+  - Select the newly created release branch
+  - The release tag name should match the release branch number 
 - [ ] **Draft a new release with releas notes**
 - [ ] **Publish Release on github**
