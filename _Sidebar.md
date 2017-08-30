@@ -10,3 +10,4 @@
 ### [Development Guidelines](https://github.com/SAP/techne/wiki/Development-Guidelines)
 * [Component Specifications](https://github.com/SAP/techne/wiki/Component-Specifications)
 * [Release Process](https://github.com/SAP/techne/wiki/Release-Process)
+* [Troubleshooting & Known Issues](https://github.com/SAP/techne/wiki/Troubleshooting-&-Known-Issues)
