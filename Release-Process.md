@@ -19,7 +19,7 @@ Releases must follow a specific order of operations. The library and website may
 
 # The docs
 
-- [ ] **Create a new release branch **
-- [ ] **Create a new release tag in github **
-- [ ] **Draft a new release with releas notes **
-- [ ] **Publish Release on github **
+- [ ] **Create a new release branch**
+- [ ] **Create a new release tag in github**
+- [ ] **Draft a new release with releas notes**
+- [ ] **Publish Release on github**
