@@ -36,7 +36,7 @@
 | **Guidance & Indicators** | Tooltip  |   |   |   |   |
 |  | Loading indicators  |   |   |   |   |
 |  | Icons  |   | [Design](https://github.com/SAP/techne/wiki/Icons)  | :heavy_check_mark:  | :heavy_check_mark:  |
-|  | Alerts  |   |   |   |   |
+|  | Alerts  |   | [Design](https://github.com/SAP/techne/wiki/Alerts) |   |   |
 |  | Tours  |   |   |   |   |
 |  | Wizards  |   |   |   |   |
 | | Status Indicators | | | :heavy_check_mark:| :heavy_check_mark:  |
