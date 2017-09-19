@@ -13,8 +13,12 @@ Releases must follow a specific order of operations. The library and website may
 - [ ] **Tag release**
 
 - [ ] **Publish package**
-
+  - Run `npm publish` to push the package to npm registry
 - [ ] **Deploy to CDN**
+  - Current temp solution is to update the directory to match the version number. 
+  - Bamboo Plan link - https://bamboo.hybris.com/build/admin/edit/editBuildTasks.action?buildKey=PTW-USPRODTECHNE2-DJ
+  - Update task "copy techne 2.0 to techne page"
+
 
 
 # The docs
