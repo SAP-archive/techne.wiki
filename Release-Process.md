@@ -3,6 +3,8 @@ Releases must follow a specific order of operations. The library and website may
 # The package
 - [ ] **Bump version**
   - Update the version number following semver standards in `package.json`
+  - Update readme.md in the root directory with the same version number as in package.json
+  - Update `./docs/_config.yml` `library_version` to same version as in package.json
 
 - [ ] **Build icons**
   - Run `gulp icons` to generate the icon font and SCSS files.
