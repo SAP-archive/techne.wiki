@@ -11,4 +11,5 @@
 * [Component Specifications](https://github.com/SAP/techne/wiki/Component-Specifications)
 * [Release Process](https://github.com/SAP/techne/wiki/Release-Process)
 * [Troubleshooting & Known Issues](https://github.com/SAP/techne/wiki/Troubleshooting-&-Known-Issues)
+* [Layout SCSS](https://github.com/SAP/techne/wiki/Layout-SCSS)
 * [Survey Results](https://github.com/SAP/techne/wiki/Survey-Results)
