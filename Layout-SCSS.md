@@ -15,7 +15,6 @@ The base grid is 12 columns with a consistent gutter — `$tn-width--gutter` �
 </div>
 ```
 
-
 **One container indented by the width of two columns**
 ```
 <div class="tn-container">
@@ -24,13 +23,13 @@ The base grid is 12 columns with a consistent gutter — `$tn-width--gutter` �
 ```
 
 # Flow mixin
-A layout mixin powers the classes above and can be used when semantic classes are preferred. 
+A layout mixin powers the classes above and can be used when semantic classes are preferred.
 
-| **@mixin** | hj |
-| `tn-flow-box` | Applies clearfix to the wrapper container |
-| `tn-flow($span: 12, $cols: 12)` | Applies width and gutter to a column |
-| `tn-flow-shift($span, $cols: 12)` | Applies addt'l margin-left to a column |
-
+| @mixin |  |
+|---|---|
+| `@include tn-flow-box` | Applies clearfix to the wrapper container |
+| `@include tn-flow($span: 12, $cols: 12)` | Applies width and gutter to a column |
+| `@include tn-flow-shift($span, $cols: 12)` | Applies addt'l margin-left to a column |
 
 The default column number is 12 but any number can be calculated by passing the second argument. For example, `@include tn-flow(6)` === `@include tn-flow(1, 2)` === `@include tn-flow(3, 6)`. The gutter — `$tn-width--gutter` — is fixed with all calculations.
 
@@ -51,12 +50,43 @@ The default column number is 12 but any number can be calculated by passing the 
 }
 ```
 
+**One container indented by the width of two columns**
+```
+<div class="tn-section">
+    <div class="tn-section__quote"></div>
+</div>
+```
+```
+.tn-section {
+  @include tn-flow-box;
+  &__quote {
+    @include tn-flow(10);
+    @include tn-flow-shift(2);
+  }
+}
+```
 
 When combined with the `@at-media` mixin, responsive behaviors can be attached to containers. 
 
-The base grid is 12 columns with a consistent gutter — `$tn-width--gutter` — between each; there is no gutter on the outside. Use `.tn-col--` with the number of columns to span, e.g., `.tn-col--2`.
-
-12 column layout 
-
+**One container indented by the width of two columns on desktop**
+```
+.tn-section {
+  @include tn-flow-box;
+  &__quote {
+    @include tn-flow();
+    @include tn-at-media(m) {
+      @include tn-flow(10);
+      @include tn-flow-shift(2);
+    }
+  }
+}
+```
 
 # Helpers
+Layout helpers classes are available when necessary. As always, these should be used sparingly. Most often, helpers take the form of `.tn-has-{property}-{value}`.
+
+| Helper |  |
+|---|---|
+| `.tn-has-clearfix` | Clears container when children are floated |
+| `.tn-has-display-flex` | Sets container to flex |
+| `.tn-has-display-block` | Sets container to block |
