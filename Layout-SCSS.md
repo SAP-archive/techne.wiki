@@ -83,7 +83,7 @@ When combined with the `@at-media` mixin, responsive behaviors can be attached t
 ```
 
 # Helpers
-Layout helpers classes are available when necessary. As always, these should be used sparingly. Most often, helpers take the form of `.tn-has-{property}-{value}`.
+Layout helpers classes are available when necessary. Most often, helpers take the form of `.tn-has-{property}-{value}`. As always, these should be used sparingly and should **NEVER** be scripted. These are purely presentational and distinct from scriptable classes which use the `.is-` prefix.
 
 | Helper |  |
 |---|---|
