@@ -1,6 +1,11 @@
 # Block components
 The main application area (`.app__main`) does not include padding by default. It is a big empty box so you must be aware of how elements fit together. Only block components should be used as direct descendants.
 
+**Page**
+- `.tn-action-bar`
+- `.tn-toolbar`
+
+**Content**
 - `.tn-card-group`
 - `.tn-container`
 - `.tn-table`
