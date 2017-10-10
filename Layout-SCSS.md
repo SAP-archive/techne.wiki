@@ -90,3 +90,4 @@ Layout helpers classes are available when necessary. Most often, helpers take th
 | `.tn-has-clearfix` | Clears container when children are floated |
 | `.tn-has-display-flex` | Sets container to flex |
 | `.tn-has-display-block` | Sets container to block |
+| `.tn-has-align-items-center` | Vertically center flexed child containers |
