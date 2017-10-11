@@ -12,3 +12,12 @@ The main application area (`.app__main`) does not include padding by default. It
 - `.tn-tree`
 
 Most commonly, use `.tn-container` around rows of content to get the proper padding on each side. 
+
+# Template types
+| Template | Use |
+|---|---|
+| Dashboard | |
+| Collection | |
+| Collection Item Details| |
+| Catalog | |
+| Catalog Item Details | |
