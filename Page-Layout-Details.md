@@ -14,10 +14,9 @@ The main application area (`.app__main`) does not include padding by default. It
 Most commonly, use `.tn-container` around rows of content to get the proper padding on each side. 
 
 # Template types
-| Template | Use |
-|---|---|
-| Dashboard | |
-| Collection | |
-| Collection Item Details| |
-| Catalog | |
-| Catalog Item Details | |
+| Template | Use | Examples |
+|---|---|---|
+| Dashboard | Highlights, stats, collection entry |  | 
+| Collection | Display structured data suited to table, tree |  _Orders, Customers, Coupons_ |
+| Catalog | Display structured data suited to cards | _Velocity Templates_ |
+| Item Details | Details and CRUD operations for an items | _Order detail, Customer detail_ |
