@@ -1,3 +1,19 @@
+# UI and APP
+
+The UI component is the highest layout level and comprises site shell containers. Generally, content and links in the `header` and `footer` will affect the entire page or go offsite. The `app` container content will most often affect the container itself.
+
+```
+.tn-ui
+    .tn-ui__header
+    .tn-ui__app
+    .tn-ui__footer
+```
+
+Both the header and footer containers can be locked in position, background colors and heights can be customized.
+
+
+
+
 # Block components
 The main application area (`.app__main`) does not include padding by default. It is a big empty box so you must be aware of how elements fit together. Only block components should be used as direct descendants.
 
