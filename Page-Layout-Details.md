@@ -24,39 +24,44 @@ The sidebar has default behavior to minimize itself at small screen sizes, a hov
 
 ## Examples
 
-A standard application UI with docked header, footer, sidebar, and a hidden overlay.
+**`.tn-ui`** — A basic application UI with static elements, all scroll normally.
 
-![](https://user-images.githubusercontent.com/424119/31569745-df2d96ee-b042-11e7-8bc5-95768625cc54.png)
+![ui-fixed-scrolled](https://user-images.githubusercontent.com/424119/31570010-6b690254-b045-11e7-939f-8a6f1cb195f9.png)
 
 ```
 <!doctype html>
 <html lang="en-us">
 <head>
-    <meta charset="utf-8">
-    <title></title>
+<meta charset="utf-8">
+<title></title>
 </head>
 <body>
-	<div class="tn-ui tn-ui--fixed">
-		<div class="tn-ui__header">
-		</div>
-		<div class="tn-ui__app">
-			<div class="tn-app">
-				<div class="tn-app__sidebar">
-				</div>
-				<main class="tn-app__main">
-				</main>
-			</div>
-		</div>
-		<div class="tn-ui__footer">
-		</div>
-    	<div class="tn-ui__overlay tn-overlay" aria-hidden="true">
-	    </div>
+<div class="tn-ui">
+	<div class="tn-ui__header">
 	</div>
+	<div class="tn-ui__app">
+		<div class="tn-app">
+			<div class="tn-app__sidebar">
+			</div>
+			<main class="tn-app__main">
+			</main>
+		</div>
+	</div>
+	<div class="tn-ui__footer">
+	</div>
+	<div class="tn-ui__overlay tn-overlay" aria-hidden="true">
+	</div>
+</div>
 </body>
 </html>
 ```
 
+**`.tn-ui--fixed`** — All elements are fixed
+![ui-not-fixed](https://user-images.githubusercontent.com/424119/31570009-6b56ce04-b045-11e7-839a-2290bdb74dac.png)
 
+```
+<div class="tn-ui tn-ui--fixed">
+```
 
 
 
