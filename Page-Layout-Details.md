@@ -24,10 +24,11 @@ The sidebar has default behavior to minimize itself at small screen sizes, a hov
 
 ## Examples
 
-**`.tn-ui`** — A basic application UI with static elements, all scroll normally.
+A basic application UI with static elements, all scroll normally.
 
-![ui-fixed-scrolled](https://user-images.githubusercontent.com/424119/31570010-6b690254-b045-11e7-939f-8a6f1cb195f9.png)
+![ui-not-fixed](https://user-images.githubusercontent.com/424119/31570009-6b56ce04-b045-11e7-839a-2290bdb74dac.png)
 
+**`.tn-ui`**
 ```
 <!doctype html>
 <html lang="en-us">
@@ -56,13 +57,24 @@ The sidebar has default behavior to minimize itself at small screen sizes, a hov
 </html>
 ```
 
-**`.tn-ui--fixed`** — All elements are fixed
-![ui-not-fixed](https://user-images.githubusercontent.com/424119/31570009-6b56ce04-b045-11e7-839a-2290bdb74dac.png)
+All elements are fixed
 
+![ui-fixed-scrolled](https://user-images.githubusercontent.com/424119/31570124-76c00e6c-b046-11e7-8406-d6736bbdac5c.png)
+
+**`.tn-ui.tn-ui--fixed`**
 ```
 <div class="tn-ui tn-ui--fixed">
 ```
 
+Overlay content visible
+
+![ui-overlay](https://user-images.githubusercontent.com/424119/31570241-71fed0c4-b047-11e7-9538-b208cb338d9d.png)
+
+**`.tn-ui__overlay[aria-hidden="false"]`**
+```
+<div class="tn-ui__overlay tn-overlay" aria-hidden="false">
+</div>
+```
 
 
 # Block components
