@@ -22,7 +22,39 @@ The `tn-app` provides the layout structure for an optional `__sidebar` and a `__
 
 The sidebar has default behavior to minimize itself at small screen sizes, a hover opens to full size. The width of both minimized and regular widths of the sidebar and background color can be customized.
 
+## Examples
 
+A standard application UI with docked header, footer, sidebar, and a hidden overlay.
+
+![](https://user-images.githubusercontent.com/424119/31569745-df2d96ee-b042-11e7-8bc5-95768625cc54.png)
+
+```
+<!doctype html>
+<html lang="en-us">
+<head>
+    <meta charset="utf-8">
+    <title></title>
+</head>
+<body>
+	<div class="tn-ui tn-ui--fixed">
+		<div class="tn-ui__header">
+		</div>
+		<div class="tn-ui__app">
+			<div class="tn-app">
+				<div class="tn-app__sidebar">
+				</div>
+				<main class="tn-app__main">
+				</main>
+			</div>
+		</div>
+		<div class="tn-ui__footer">
+		</div>
+    	<div class="tn-ui__overlay tn-overlay" aria-hidden="true">
+	    </div>
+	</div>
+</body>
+</html>
+```
 
 
 
