@@ -1,6 +1,6 @@
 # UI and APP
 
-The UI component is the highest layout level and comprises site shell containers. Generally, content and links in the `header` and `footer` will affect the entire page or go offsite. The `app` container content will most often affect the container itself.  The `overlay` container is available for modals that must block the entire UI.
+The `tn-ui component is the highest layout level and comprises site shell containers. Generally, content and links in the `header` and `footer` will affect the entire page or go offsite. The `app` container content will most often affect the container itself.  The `overlay` container is available for modals that must block the entire UI.
 
 ```
 .tn-ui
@@ -11,6 +11,19 @@ The UI component is the highest layout level and comprises site shell containers
 ```
 
 Both the header and footer containers can be locked in position, background colors and heights can be customized.
+
+The `tn-app` provides the layout structure for an optional sidebar and a main content area. This is the app level content that could easily stand on its own outside of the UI structure. Sidebar navigation will mostly affect the contents of the main app area. When the UI is fixed, the app containers will scroll the contents within.
+
+```
+.tn-app
+    .tn-app__sidebar
+    .tn-app__main
+```
+
+The sidebar has default behavior to minimize itself at small screen sizes, a hover opens to full size. The width of both minimized and regular widths of the sidebar and background color can be customized.
+
+
+
 
 
 
