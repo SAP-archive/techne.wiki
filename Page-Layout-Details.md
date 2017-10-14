@@ -37,7 +37,7 @@ A basic application UI with static elements, all scroll normally.
     <title></title>
   </head>
   <body>
-    <div class="tn-ui tn-ui--fixed">
+    <div class="tn-ui">
       <div class="tn-ui__header">
       </div>
       <div class="tn-ui__app">
@@ -50,7 +50,7 @@ A basic application UI with static elements, all scroll normally.
       </div>
       <div class="tn-ui__footer">
       </div>
-      <div class="tn-ui__overlay tn-overlay" aria-hidden="false">
+      <div class="tn-ui__overlay tn-overlay" aria-hidden="true">
       </div>
     </div>
   </body>
