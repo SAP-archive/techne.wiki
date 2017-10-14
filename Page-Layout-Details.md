@@ -32,28 +32,28 @@ A basic application UI with static elements, all scroll normally.
 ```
 <!doctype html>
 <html lang="en-us">
-	<head>
-		<meta charset="utf-8">
-		<title></title>
-	</head>
-	<body>
-		<div class="tn-ui tn-ui--fixed">
-			<div class="tn-ui__header">
-			</div>
-			<div class="tn-ui__app">
-				<div class="tn-app">
-					<div class="tn-app__sidebar">
-					</div>
-					<main class="tn-app__main">
-					</main>
-				</div>
-			</div>
-			<div class="tn-ui__footer">
-			</div>
-			<div class="tn-ui__overlay tn-overlay" aria-hidden="false">
-			</div>
-		</div>
-	</body>
+  <head>
+    <meta charset="utf-8">
+    <title></title>
+  </head>
+  <body>
+    <div class="tn-ui tn-ui--fixed">
+      <div class="tn-ui__header">
+      </div>
+      <div class="tn-ui__app">
+        <div class="tn-app">
+          <div class="tn-app__sidebar">
+          </div>
+          <main class="tn-app__main">
+          </main>
+        </div>
+      </div>
+      <div class="tn-ui__footer">
+      </div>
+      <div class="tn-ui__overlay tn-overlay" aria-hidden="false">
+      </div>
+    </div>
+  </body>
 </html>
 ```
 
