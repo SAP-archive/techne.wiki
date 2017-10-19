@@ -78,19 +78,16 @@ Overlay content visible
 
 
 # Block components
-The main application area (`.app__main`) does not include padding by default. It is a big empty box so you must be aware of how elements fit together. Only block components should be used as direct descendants.
+The main application area (`.app__main`) does not include padding by default. It is a big empty box so you must be aware of how elements fit together. Only block components which span the entire content area should be used as direct descendants.
 
 **Page**
 - `.tn-action-bar`
 - `.tn-toolbar`
 
 **Content**
-- `.tn-card-group`
-- `.tn-container`
-- `.tn-table`
-- `.tn-tree`
+- `.tn-section`
 
-Most commonly, use `.tn-container` around rows of content to get the proper padding on each side. 
+Most commonly, use `.tn-section` with either `.tn-container` and columns inside or collection containers like `.tn-tree` or `.tn-table`.
 
 # Template types
 | Template | Use | Examples |
