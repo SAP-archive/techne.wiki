@@ -6,6 +6,7 @@
 ### [Techne 2.0 Goals](https://github.com/SAP/techne/wiki/Techne-2.0-Goals)
 
 ### [Techne 2.0 Components](https://github.com/SAP/techne/wiki/Techne-Components)
+* [Sample Component Issue](https://github.com/SAP/techne/wiki/Sample-Component-Issue)
 
 ### [Development Guidelines](https://github.com/SAP/techne/wiki/Development-Guidelines)
 * [Component Specifications](https://github.com/SAP/techne/wiki/Component-Specifications)
